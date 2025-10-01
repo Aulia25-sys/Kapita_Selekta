@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aulia Rahmi Shakira | AI & ML Developer | Neon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <a href="#home" class="logo-link"><div class="logo">Aulia Shakira</div></a>
+            <div class="nav-right">
+                <button id="lang-switch" class="btn btn-lang" data-current-lang="id">EN</button> 
+                <ul class="nav-links">
+                    <li><a href="#home" class="active" data-lang-key="nav_home">Beranda</a></li>
+                    <li><a href="#swebok-ai" data-lang-key="nav_swebok">SWEBOK & Filosofi AI</a></li>
+                    <li><a href="#swot-analysis" data-lang-key="nav_swot">Analisis SWOT</a></li>
+                    <li><a href="#porter-analysis" data-lang-key="nav_porter">Analisis 5F Porter</a></li>
+                    <li><a href="#projects" data-lang-key="nav_projects">Rencana KP & Skripsi</a></li>
+                    <li><a href="#contact" data-lang-key="nav_contact">Kontak</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="profile-image-container">
+                <img src="aul.png" alt="Aulia Rahmi Shakira Profile" class="profile-image">
+            </div>
+            
+            <div class="hero-content">
+                <h1 data-lang-key="hero_hi">Hi, It's <strong style="color: var(--accent-color);">Aulia</strong></h1>
+                <div class="typing-container">
+                    <span class="static-text" data-lang-key="hero_im_a">Saya seorang </span>
+                    <span id="typing-text" class="typed-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="intro-text" data-lang-key="hero_intro">Web ini dirancang sebagai bagian dari <strong>Tugas Kapita Selekta</strong>. Fokus saya adalah pengembangan sistem cerdas menggunakan <strong>Deep Learning</strong> (TensorFlow, PyTorch) dan penerapan prinsip rekayasa perangkat lunak SWEBOK.</p>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/aulia-shakira-2b3998293" target="_blank" title="LinkedIn Aulia"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Aulia25-sys/Kapita_Selekta.git" target="_blank" title="GitHub Aulia"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-outline btn-hire" data-lang-key="btn_view_projects">Lihat Proyek</a>
+                    <a href="#contact" class="btn btn-outline btn-contact" data-lang-key="btn_contact">Hubungi</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="swebok-ai" class="section-padded">
+            <h2 class="section-title" data-lang-key="title_swebok">SWEBOK & Filosofi Pengembangan AI</h2>
+            <div class="swebok-content-wrapper">
+                <div class="swebok-ai-item card-box">
+                    <h4 data-lang-key="swebok_steroid_title"><i class="fas fa-brain"></i> Filosofi AI/ML (Kekuatan Steroid)</h4>
+                    <p data-lang-key="swebok_steroid_desc">Fondasi pengembangan saya didukung oleh Steroid (Digital, Mobile, Personal, Virtual), yang merupakan teknologi pendorong globalisasi. Ini memungkinkan akses ke platform open-source (TensorFlow/PyTorch) dan dataset global, mempercepat proses riset dan kolaborasi.</p>
+                </div>
+                <div class="swebok-ai-item card-box">
+                    <h4 data-lang-key="swebok_pillars_title"><i class="fas fa-tools"></i> SWEBOK: Pilar Rekayasa Perangkat Lunak</h4>
+                    <ul>
+                        <li data-lang-key="swebok_req_design">Requirements & Design: Fokus pada analisis kebutuhan nyata pengguna sebelum implementasi algoritma.</li>
+                        <li data-lang-key="swebok_construction">Construction & Testing: Implementasi menggunakan Python/TensorFlow/PyTorch dan pengujian dengan metrik Akurasi, Precision, Recall, atau RMSE.</li>
+                        <li data-lang-key="swebok_practice">Professional Practice: Menekankan etika, keamanan data, dan mitigasi bias dalam dataset AI.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section id="swot-analysis" class="section-padded">
+            <h2 class="section-title" data-lang-key="title_swot">Analisis SWOT: Penilaian Diri dalam AI/ML</h2>
+            
+            <div class="swot-timeline-wrapper">
+                <div class="timeline-line"></div>
+                
+                <div class="swot-item timeline-left s-strength card-box">
+                    <div class="swot-dot"></div>
+                    <h4 data-lang-key="swot_s_title">Kekuatan (Strengths)</h4>
+                    <ul>
+                        <li data-lang-key="swot_s1">Menguasai dasar Python dan framework AI (TensorFlow, PyTorch).</li>
+                        <li data-lang-key="swot_s2">Memiliki minat kuat pada AI dan VR.</li>
+                        <li data-lang-key="swot_s3">Terbiasa belajar mandiri (jurnal, komunitas).</li>
+                    </ul>
+                </div>
+                
+                <div class="swot-item timeline-right s-weakness card-box">
+                    <div class="swot-dot"></div>
+                    <h4 data-lang-key="swot_w_title">Kelemahan (Weakness)</h4>
+                    <ul>
+                        <li data-lang-key="swot_w1">Kurang pengalaman implementasi proyek skala besar.</li>
+                        <li data-lang-key="swot_w2">Manajemen waktu masih perlu ditingkatkan.</li>
+                        <li data-lang-key="swot_w3">Pemahaman hardware VR masih terbatas.</li>
+                    </ul>
+                </div>
+                
+                <div class="swot-item timeline-left s-opportunity card-box">
+                    <div class="swot-dot"></div>
+                    <h4 data-lang-key="swot_o_title">Peluang (Opportunity)</h4>
+                    <ul>
+                        <li data-lang-key="swot_o1">AI & VR sangat dibutuhkan di berbagai bidang.</li>
+                        <li data-lang-key="swot_o2">Banyak dataset dan library open-source tersedia.</li>
+                        <li data-lang-key="swot_o3">Peluang kolaborasi luas.</li>
+                    </ul>
+                </div>
+                
+                <div class="swot-item timeline-right s-threat card-box">
+                    <div class="swot-dot"></div>
+                    <h4 data-lang-key="swot_t_title">Ancaman (Threat)</h4>
+                    <ul>
+                        <li data-lang-key="swot_t1">Persaingan ketat dengan profesional lain di bidang AI.</li>
+                        <li data-lang-key="swot_t2">Perkembangan teknologi sangat cepat (cepat usang).</li>
+                        <li data-lang-key="swot_t3">Risiko keterbatasan sumber daya (GPU, perangkat VR).</li>
+                    </ul>
+                </div>
+                <div style="clear: both;"></div> 
+            </div>
+        </section>
+        
+        <section id="porter-analysis" class="section-padded">
+            <h2 class="section-title" data-lang-key="title_porter">Analisis 5F Porter: Industri AI/ML</h2>
+            <p class="click-cue" data-lang-key="porter_cue">💡 Klik pada lingkaran (Persaingan Industri) atau kotak kekuatan lain untuk melihat detail analisis.</p>
+            <div class="porter-diagram-container">
+                
+                <div class="porter-center" data-key="p-rivalry">
+                    <span class="porter-title" data-lang-key="porter_rivalry_short">Persaingan Industri</span>
+                </div>
+                <div class="porter-force p-suppliers" data-key="p-suppliers">
+                    <i class="fas fa-handshake"></i>
+                    <p data-lang-key="porter_suppliers_short">Daya Tawar Pemasok</p>
+                </div>
+                
+                <div class="porter-force p-buyers" data-key="p-buyers">
+                    <i class="fas fa-users"></i>
+                    <p data-lang-key="porter_buyers_short">Daya Tawar Pembeli</p>
+                </div>
+                
+                <div class="porter-force p-new-entrants" data-key="p-new-entrants">
+                    <i class="fas fa-user-plus"></i>
+                    <p data-lang-key="porter_new-entrants_short">Ancaman Pendatang Baru</p>
+                </div>
+                
+                <div class="porter-force p-substitutes" data-key="p-substitutes">
+                    <i class="fas fa-exchange-alt"></i>
+                    <p data-lang-key="porter_substitutes_short">Ancaman Produk Substitusi</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-padded">
+            <h2 class="section-title" data-lang-key="title_projects">Rencana KP dan Skripsi</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card-item card-box glow-active">
+                    <div class="project-icon"><i class="fas fa-university"></i></div>
+                    <h3 data-lang-key="proj_skripsi_title">Skripsi: Hybrid Fraud Detection</h3>
+                    <p class="project-desc" data-lang-key="proj_skripsi_desc">Mendeteksi Fraud Transaksi Digital menggunakan <strong>Hybrid Machine Learning</strong> (Supervised + Unsupervised) untuk mengatasi data <em>fraud</em> yang jarang dan tidak seimbang.</p>
+                </div>
+                
+                <div class="project-card-item card-box">
+                    <div class="project-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3 data-lang-key="proj_kp_title">Kerja Praktik: XAI for Loan Default</h3>
+                    <p class="project-desc" data-lang-key="proj_kp_desc">Prediksi Default Pinjaman Online menggunakan <strong>Explainable AI (XAI)</strong> (SHAP/LIME) untuk menghasilkan keputusan kredit yang lebih transparan dan adil.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-padded">
+            <h2 class="section-title" data-lang-key="title_contact">Hubungi Saya</h2>
+            <div class="contact-form-container">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nama Anda" data-lang-placeholder="contact_name_ph" required>
+                        <input type="email" placeholder="Email" data-lang-placeholder="contact_email_ph" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Nomor Telepon" data-lang-placeholder="contact_phone_ph">
+                        <input type="text" placeholder="Subjek" data-lang-placeholder="contact_subject_ph" required>
+                    </div>
+                    <textarea placeholder="Pesan Anda" data-lang-placeholder="contact_message_ph" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-send" data-lang-key="btn_send">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-social">
+            <a href="https://www.linkedin.com/in/aulia-shakira-2b3998293" target="_blank" title="LinkedIn Aulia" class="social-footer-icon"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/Aulia25-sys/Kapita_Selekta.git" target="_blank" title="GitHub Aulia" class="social-footer-icon"><i class="fab fa-github"></i></a>
+            <a href="#" title="Instagram" class="social-footer-icon"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div class="footer-links">
+            <a href="#swebok-ai">SWEBOK</a>
+            <a href="#swot-analysis">SWOT</a>
+            <a href="#porter-analysis">Porter</a>
+            <a href="#projects" data-lang-key="footer_projects">Proyek</a>
+        </div>
+        <p data-lang-key="footer_copyright">&copy; 2025 Aulia Rahmi Shakira | Hak Cipta Dilindungi</p>
+    </footer>
+
+    <div id="porter-modal" class="porter-modal">
+        <div class="porter-modal-content card-box">
+            <span class="porter-close-btn">&times;</span>
+            <h3 id="modal-title"></h3>
+            <p id="modal-level"></p>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
